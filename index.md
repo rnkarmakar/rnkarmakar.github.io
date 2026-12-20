@@ -22,16 +22,16 @@ This website collects my research work, notes and other random stuff. Feel free 
   </div>
   <ul class="noticeboard__list">
     <li class="noticeboard__item">
+      <span class="noticeboard__date">December 2026</span>
+      <span class="noticeboard__text">Started job as a Research Assistant at AIST, Japan.</span>
+    </li>      
+    <li class="noticeboard__item">
       <span class="noticeboard__date">October 2026</span>
       <span class="noticeboard__text">Advanced from Research Student to PhD  at Kyushu University, Fukuoka.</span>
     </li>    
     <li class="noticeboard__item">
       <span class="noticeboard__date">September 2025</span>
       <span class="noticeboard__text">Started as a Research Student at Kyushu University, Fukuoka.</span>
-    </li>
-    <li class="noticeboard__item">
-      <span class="noticeboard__date">Aug 2025</span>
-      <span class="noticeboard__text">Completed Research Assistant position at the Department of Mathematics, NUS.</span>
     </li>
   </ul>
 </section>
