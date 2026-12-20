@@ -45,6 +45,11 @@ nav_order: 2
   <h3>Employment</h3>
   
   <div class="cv-item">
+    <div class="cv-left"><strong>Research Assistant</strong>, 産業技術総合研究所 / AIST, Japan</div>
+    <div class="cv-right">2026-</div>
+  </div>
+  
+  <div class="cv-item">
     <div class="cv-left"><strong>Research Assistant</strong>, National University of Singapore</div>
     <div class="cv-right">2024–2025</div>
   </div>
