@@ -76,6 +76,3 @@ And so, while there are many paths to truth, and some of them have been automate
 
 It should then be clear that one of the roles of human researchers is to arrive at truth in a way accessible to humans but not to AI models. Current models don't seem to have a good theory of mind for their human users, and they struggle to explain their reasoning to us. But a human can understand the minds of other humans in their field better, and the onus is on them to show how a human could arrive at the same truth. Note that a particular advantage we have in this age is that we now have evidence or proof of truth before we make an effort to arrive at it - the AIs have helped us that way. We can now work hard towards opening up a path for other humans, knowing that the destination exists and has been discovered by another rational mind like ours. 
 
----
-
-The visual and interaction examples are original, lightweight implementations inspired by the patterns shown in [Clarity](https://shikun.io/projects/clarity). They do not use Clarity’s source files or assets at runtime.
