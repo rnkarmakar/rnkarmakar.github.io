@@ -52,7 +52,7 @@ that we do all the time. We can hear a Do and a Re in the same octave and correc
 
 An just like intuition, there are many more ways to arrive at truth. I want to talk about one particular way which sounds kind'a curious to me (just as an aside). 
 
-At the time of writing of this post, the \(P = NP\) conjecture is still unresolved. Let assume that by next year, we invent a reasonable way to send significant amount of information back and forth in time (I am using this as a weak definition of time travel). And let us say that humanity does resolve \\(P = NP\\) sometime in the future. Then it
+At the time of writing of this post, the \(P = NP\) conjecture is still unresolved. Let assume that by next year, we invent a reasonable way to send significant amount of information back and forth in time (I am using this as a weak definition of time travel). And let us say that humanity does resolve \(P = NP\) sometime in the future. Then it
 should be possible for someone in this future to <em>send back</em> a Lean-verifiable proof or disproof of the conjecture. In that case, humantiy would **have** the truth of the conjecture (or its negation), without going through any deductive or intuitive process at all! Note that this way of arriving at the truth is enabled by our physical world and is independent of the logical framework of math which is required to establish the truth.
 
 ## AI and Truth {#ai}
