@@ -57,13 +57,20 @@ should be possible for someone in this future to "send back" a Lean verifiable p
 
 My view of the AI revolution is that it has significantly automated some ways to arrive at truth. I think it is safe to say that by now, frontier models have become
 significantly better problem solvers than any single human being (and in some cases, all humans combined). They can reason about open conjectures in math and arrive at their
-truth and falsehood in their own way. With the popularity of Lean rising, they even have a way to establish the truth. But notice what we have lost in the process - human understanding/intuition/insight which traditionally came earlier than proof of truth, is no longer necessary to arrive at the truh. And it seems to be popular practice now to read AI generated proofs and try to "arrive at the same result" in a human-understandable way.
+truth and falsehood in their own way. With the popularity of Lean rising, they even have a way to establish the truth. But notice what we have lost in the process - human understanding which traditionally came earlier than proof, is no longer necessary to arrive at the truh. Human insight is no longer the only way to arrive at the truth of conjectures.
 
-This is not restricted just to math conjectures. Let us take experiments for instance, in the field of machine learning. 
+This is not only about math conjectures. It had been observed in chess through AI like AlphaZero, even before LLMs like ChatGPT became a thing. Humans traditionally pushed side pawns as an immediate attack, whereas the AI would push them just to leave a small "hook" on the side of the board that could weaken the opponent's king 20 or 30 moves later—something humans hadn't really been doing. Magnus Carlsen talked about it in detail in his podcast with Joe Rogan:
+
+"Often, when you play against them, the moves that they make, they are not necessarily relevant as to what a human would do in that situation. Because we just think, we just think differently."
+<a href="https://www.youtube.com/watch?v=ybuJ_nIXwGE&t=6258s">Joe Rogan Experience #2275 - Magnus Carlsen</a>
 
 ## Acceptable paths {#acceptable}
 
+And so, while there are many paths to truth, and some of them have been automated by AI, there are only a few paths which are acceptable in some platforms. Let us say you are writing a paper that proves a conjecture. If you want to upload a preprint to arxiv, the bar is fairly low. It should not be complete nonsense, but it doesn't need to be logically correct, and it certainly doesn't need to be human-readable. An easy way to see this is that AI companies have recently posted several of their resolutions to famous conjectures on platforms like arxiv, but those papers still require significant effort on the part of researchers who struggle to understand the AI written proofs. On the other hand, a journal publication requires a fair amount of readability, and you can generally expect your paper to get rejected (or at least require a major revision) by a top journal in your field if you have not made an effort to write up the solution yourself.
+
 ## Role of humans {#humans}
+
+It should then be clear that one of the roles of human researchers is to arrive at truth in a way accessible to humans but not to AI models. Current models don't seem to have a good theory of mind for their human users, and they struggle to explain their reasoning to us. But a human can understand the minds of other humans in their field better, and the onus is on them to show how a human could arrive at the same truth. Note that a particular advantage we have in this age is that we now have evidence or proof of truth before we make an effort to arrive at it - the AIs have helped us that way. We can now work hard towards opening up a path for other humans, knowing that the destination exists and has been discovered by another rational mind like ours. 
 
 ---
 
