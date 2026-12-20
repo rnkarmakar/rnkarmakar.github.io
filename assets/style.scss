@@ -490,6 +490,25 @@ ul.compact-list {
   font-weight: 700;
 }
 
+.clarity-blog__body .clarity-blog__math {
+  display: inline-block;
+  color: #334952;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05em;
+  white-space: nowrap;
+}
+
+.clarity-blog__body .clarity-blog__math var {
+  font-style: italic;
+}
+
+.clarity-blog__body .clarity-blog__math sup {
+  position: relative;
+  top: -0.15em;
+  font-size: 0.72em;
+  line-height: 0;
+}
+
 .clarity-blog__body mjx-container {
   color: #334952;
 }
