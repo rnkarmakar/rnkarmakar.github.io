@@ -43,7 +43,7 @@ defining <a href="https://en.wikipedia.org/wiki/Falsifiability">what it means fo
 
 ## Paths to Truth {#paths}
 
-Now although you need a test to establish truth, there can be less rigorous ways to <em>arrive at</em> the truth. For instance, the graph of \(y = x^2\) tells me that a line segment
+Now although you need a test to establish truth, there can be less rigorous ways to <em>arrive at</em> the truth. For instance, the graph of <span class="clarity-blog__math" aria-label="y equals x squared"><var>y</var> = <var>x</var><sup>2</sup></span> tells me that a line segment
 joining two distinct points on it will lie above it, a property called <em>convexity</em>. However, the mathematically acceptable way to prove it would be two write down the equations and derive this fact from definitions. Note that one could also have simply started from the definitions and arrived the same conclusion, but looking at the graph
 simply makes it obvious. In that sense, visual reasoning is a more efficient way to arrive at the property of convexity than algebra, though <strong>the latter is the only way to establish its truth.</strong>
 
@@ -52,7 +52,7 @@ that we do all the time. We can hear a Do and a Re in the same octave and correc
 
 An just like intuition, there are many more ways to arrive at truth. I want to talk about one particular way which sounds kind'a curious to me (just as an aside). 
 
-At the time of writing of this post, the \(P = NP\) conjecture is still unresolved. Let assume that by next year, we invent a reasonable way to send significant amount of information back and forth in time (I am using this as a weak definition of time travel). And let us say that humanity does resolve \(P = NP\) sometime in the future. Then it
+At the time of writing of this post, the <span class="clarity-blog__math" aria-label="P equals NP"><var>P</var> = <var>NP</var></span> conjecture is still unresolved. Let assume that by next year, we invent a reasonable way to send significant amount of information back and forth in time (I am using this as a weak definition of time travel). And let us say that humanity does resolve <span class="clarity-blog__math" aria-label="P equals NP"><var>P</var> = <var>NP</var></span> sometime in the future. Then it
 should be possible for someone in this future to <em>send back</em> a Lean-verifiable proof or disproof of the conjecture. In that case, humantiy would **have** the truth of the conjecture (or its negation), without going through any deductive or intuitive process at all! Note that this way of arriving at the truth is enabled by our physical world and is independent of the logical framework of math which is required to establish the truth.
 
 ## AI and Truth {#ai}
