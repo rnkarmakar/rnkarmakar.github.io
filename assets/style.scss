@@ -481,6 +481,25 @@ ul.compact-list {
   outline: 2px solid #7393a1;
   outline-offset: 3px;
 }
+.clarity-blog__body em {
+  font-style: italic;
+}
+
+.clarity-blog__body strong {
+  color: #2e424b;
+  font-weight: 700;
+}
+
+.clarity-blog__body mjx-container {
+  color: #334952;
+}
+
+.clarity-blog__body mjx-container[display="true"] {
+  display: block;
+  overflow-x: auto;
+  margin: 1.25rem 0 1.5rem;
+  text-align: center;
+}
 
 .clarity-blog__post-footer {
   max-width: 46rem;
