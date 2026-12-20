@@ -1,5 +1,6 @@
 # _config.yml
 title: "Rathin’s corner"
+timezone: Asia/Tokyo
 description: "Experiments, notes and projects."
 
 plugins:
