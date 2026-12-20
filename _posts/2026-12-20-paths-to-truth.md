@@ -1,6 +1,6 @@
 ---
 title: "Paths to Truth in the Age of AI"
-date: 2026-12-26 09:00:00 +0900
+date: 2026-12-21 00:54:47 +0900
 description: "A perspective on how humans arrive at truth and what this means in the age of AI"
 tags: [AI, research, logic, intuition]
 clarity_demo: true
@@ -33,8 +33,10 @@ call this viewpoint too narrow, because we often end up using other people's wor
 But as a working definition of research, let us say that it is the act of "searching again". Search for what, you say. I would say searching for the truth, whatever
 that means. I take this viewpoint from Neel Nanda, who is a researcher in machine learning. 
 
-"Our ultimate goal in doing research is to uncover the truth about what’s really going on in the domain of interest."
-(<a href="https://www.alignmentforum.org/posts/cbBwwm4jW6AZctymL/my-research-process-key-mindsets-truth-seeking">https://www.alignmentforum.org/posts/cbBwwm4jW6AZctymL/my-research-process-key-mindsets-truth-seeking</a>)
+<blockquote cite="https://www.alignmentforum.org/posts/cbBwwm4jW6AZctymL/my-research-process-key-mindsets-truth-seeking">
+  <p>“Our ultimate goal in doing research is to uncover the truth about what’s really going on in the domain of interest.”</p>
+  <p class="clarity-blog__quote-attribution">— Neel Nanda, <cite><a href="https://www.alignmentforum.org/posts/cbBwwm4jW6AZctymL/my-research-process-key-mindsets-truth-seeking">My research process: key mindsets for truth-seeking</a></cite></p>
+</blockquote>
 
 Truth can simply mean a fact about a physical phenomenon, a mathematical object, an emergent property of an AI model etc. You need to have a test 
 defining <a href="https://en.wikipedia.org/wiki/Falsifiability">what it means for the fact to be false</a>, and you should be able to show that the fact resists all such tests for falsehood. In physics, that test might be an agreed upon set of experiments, in mathematics it is a logical proof of falsehood (or an automated way would be Lean verification).
@@ -61,8 +63,10 @@ truth and falsehood in their own way. With the popularity of Lean rising, they e
 
 This is not only about math conjectures. It had been observed in chess through AI like AlphaZero, even before LLMs like ChatGPT became a thing. Humans traditionally pushed side pawns as an immediate attack, whereas the AI would push them just to leave a small "hook" on the side of the board that could weaken the opponent's king 20 or 30 moves later—something humans hadn't really been doing. Magnus Carlsen talked about it in detail in his podcast with Joe Rogan:
 
-"Often, when you play against them, the moves that they make, they are not necessarily relevant as to what a human would do in that situation. Because we just think, we just think differently."
-<a href="https://www.youtube.com/watch?v=ybuJ_nIXwGE&t=6258s">Joe Rogan Experience #2275 - Magnus Carlsen</a>
+<blockquote cite="https://www.youtube.com/watch?v=ybuJ_nIXwGE&amp;t=6258s">
+  <p>“Often, when you play against them, the moves that they make, they are not necessarily relevant as to what a human would do in that situation. Because we just think, we just think differently.”</p>
+  <p class="clarity-blog__quote-attribution">— Magnus Carlsen, <cite><a href="https://www.youtube.com/watch?v=ybuJ_nIXwGE&amp;t=6258s">The Joe Rogan Experience #2275</a></cite></p>
+</blockquote>
 
 ## Acceptable paths {#acceptable}
 
