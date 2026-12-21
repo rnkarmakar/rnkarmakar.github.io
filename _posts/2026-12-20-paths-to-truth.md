@@ -25,8 +25,8 @@ to be involved in this process of research, at all?
 
 ## Goal of Research {#goal}
 
-Let us first acknowledge that the meaning of research varies by the field and even within the same field. For the average biologist, it is probably more important
-to develop new drugs which are provably useful for curing diseases, than it is to completely understand the mechanism behind its working. For the average mathematician like
+Let us first acknowledge that the meaning of research varies by field and even within the same field. For the average biologist, it is probably more important
+to develop new drugs which are provably useful for curing diseases, than it is to completely understand the mechanism behind their working. For the average mathematician like
 me, this is reversed. We tend to focus on completely understanding a theorem before finding applications (in theory or practice). And some mathematicians will
 call this viewpoint too narrow, because we often end up using other people's work in our own before completely understanding it. 
 
@@ -50,14 +50,14 @@ simply makes it obvious. In that sense, visual reasoning is a more efficient way
 Visual reasoning in this example is a special case of this more general tool that humans have to arriving at the truth, called <em>intuition</em>. It is the fast implicit reasoning
 that we do all the time. We can hear a Do and a Re in the same octave and correctly identify Re as being the higher pitch, although it would take a tuner to establish this for sure. We can read comments on X and feel positive sentiment towards a political leader even before we establish it for sure through elections.
 
-An just like intuition, there are many more ways to arrive at truth. I want to talk about one particular way which sounds kind'a curious to me (just as an aside). 
+And just like intuition, there are many more ways to arrive at truth. I want to talk about one particular way which sounds kind'a curious to me (just as an aside). 
 
 At the time of writing of this post, the <span class="clarity-blog__math" aria-label="P equals NP"><var>P</var> = <var>NP</var></span> conjecture is still unresolved. Let assume that by next year, we invent a reasonable way to send significant amount of information back and forth in time (I am using this as a weak definition of time travel). And let us say that humanity does resolve <span class="clarity-blog__math" aria-label="P equals NP"><var>P</var> = <var>NP</var></span> sometime in the future. Then it
 should be possible for someone in this future to <em>send back</em> a Lean-verifiable proof or disproof of the conjecture. In that case, humantiy would **have** the truth of the conjecture (or its negation), without going through any deductive or intuitive process at all! Note that this way of arriving at the truth is enabled by our physical world and is independent of the logical framework of math which is required to establish the truth.
 
 ## AI and Truth {#ai}
 
-My view of the AI revolution is that it has significantly automated some ways to arrive at truth. I think it is safe to say that by now, frontier models have become
+My view of the AI revolution is that it has significantly automated some ways of arriving at truth. I think it is safe to say that by now, frontier models have become
 significantly better problem solvers than any single human being (and in some cases, all humans combined). They can reason about open conjectures in math and arrive at their
 truth and falsehood in their own way. With the popularity of Lean rising, they even have a way to establish the truth. But notice what we have lost in the process: <strong>human understanding, which traditionally came earlier than proof, is no longer necessary to arrive at the truth.</strong> Human insight is no longer the only way to arrive at the truth of conjectures.
 
